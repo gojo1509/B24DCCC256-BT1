@@ -1,0 +1,26 @@
+.box {
+  background-color: rgb(24, 173, 124);
+  border-radius: 30px;
+  display: flex;
+  padding: 50px;
+}
+img {
+  width: 300px;
+  border-radius: 15px;
+}
+.infor {
+  padding-left: 65px;
+  color: aliceblue;
+  font-size: 20px;
+}
+button {
+  width: 150px;
+  height: 40px;
+  border-radius: 15px;
+  border: 1px solid rgb(194, 119, 7);
+  cursor: pointer;
+}
+button:hover {
+  background-color: rgb(194, 119, 7);
+  border: 1px solid aliceblue;
+}
